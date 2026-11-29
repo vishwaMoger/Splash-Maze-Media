@@ -3,6 +3,8 @@
 Cover art and trailers for **Splash Maze**, a relaxing swipe-to-paint maze puzzle for web and mobile.
 Swipe the ball, paint every tile, and dodge saws, spikes and cracked floors across 500+ levels.
 
+### [▶ Play Splash Maze on GameDistribution](https://gamedistribution.com/games/splash-maze:-paint-puzzle/)
+
 ![Splash Maze](covers/splash-maze-cover-1920x1080.jpg)
 
 ## Trailers
